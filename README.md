@@ -15,3 +15,5 @@ I just found out that [Claude Code](https://claude.com/product/claude-code) is c
 
 - Install package using `pnpm install`. Or do `npm init` then `npm install`
 - Run `npx tsx main.tsx`
+
+<img width="430" height="37" alt="image" src="https://github.com/user-attachments/assets/989f8c51-43fd-460d-a582-9273265fec5c" />
