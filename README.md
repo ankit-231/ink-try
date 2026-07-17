@@ -1,2 +1,2 @@
 # ink-try
-Trying out ink framework
+Just trying out the ink framework: https://github.com/vadimdemedes/ink
